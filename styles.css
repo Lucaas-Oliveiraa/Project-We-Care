@@ -117,18 +117,76 @@ section {
     }
 }
 
+/* Telas menores: imagem em cima, texto embaixo */
+@media (max-width: 1300px) {
+    header {
+        margin: 24px 0 48px;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .img-logo {
+        display: block;
+        width: calc(100% - 32px);
+        max-width: 568px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    section {
+        display: block;
+        max-width: 560px;
+        margin: 32px auto;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .wecare,
+    .wecare2,
+    .text {
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
 /* Celulares */
 @media (max-width: 600px) {
+    header {
+        margin-bottom: 32px;
+    }
+
     .link-header {
         display: inline-block;
         margin: 0 8px 12px;
+        font-size: 18px;
+    }
+
+    .button1 {
+        font-size: 18px;
+    }
+
+    .wecare {
+        font-size: clamp(44px, 17vw, 80px);
+        line-height: 1.1;
+    }
+
+    .wecare2 {
+        font-size: clamp(28px, 10vw, 48px);
+        line-height: 1.3;
     }
 
     .text {
+        font-size: 18px;
+        line-height: 1.6;
         text-align: left;
+        margin: 24px 0 40px;
     }
 
     .button2 {
         width: 100%;
+        max-width: 320px;
+        font-size: 22px;
     }
 }
